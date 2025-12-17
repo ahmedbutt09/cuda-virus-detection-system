@@ -1,0 +1,2 @@
+This is a test file.
+Contains [CLEANED] and some extra text.

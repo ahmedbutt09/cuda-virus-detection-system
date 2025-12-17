@@ -1,0 +1,5 @@
+This is a test file containing malicious patterns.
+ embedded in the content.
+Some normal text here to make it look legitimate.
+ found in this section.
+Additional content to simulate a real file.
